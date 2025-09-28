@@ -1,0 +1,11 @@
+id,name,region,phone,room,language,email,department,position
+P001,John Smith,North,555-0101,101,English,john.smith@example.com,Operations,Manager
+P002,Maria Garcia,South,555-0102,205,Spanish,maria.garcia@example.com,Security,Officer
+P003,David Chen,East,555-0103,301,English,david.chen@example.com,Maintenance,Technician
+P004,Sarah Johnson,West,555-0104,150,English,sarah.johnson@example.com,Administration,Coordinator
+P005,Ahmed Hassan,North,555-0105,102,English,ahmed.hassan@example.com,IT,Specialist
+P006,Lisa Wong,South,555-0106,210,English,lisa.wong@example.com,Operations,Supervisor
+P007,Carlos Rodriguez,East,555-0107,305,Spanish,carlos.rodriguez@example.com,Security,Guard
+P008,Emma Thompson,West,555-0108,155,English,emma.thompson@example.com,HR,Representative
+P009,Michael Davis,North,555-0109,105,English,michael.davis@example.com,Operations,Technician
+P010,Yuki Tanaka,South,555-0110,215,Japanese,yuki.tanaka@example.com,Quality,Inspector

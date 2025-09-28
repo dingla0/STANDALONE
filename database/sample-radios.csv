@@ -1,0 +1,16 @@
+id,model,frequency,serial_number,purchase_date,status,notes,location
+R001,Motorola XTN446,446 MHz,MT12345,2023-01-15,available,Good condition,Storage Room A
+R002,Motorola XTN446,446 MHz,MT12346,2023-01-15,available,Good condition,Storage Room A
+R003,Baofeng UV-5R,144-148 MHz,BF54321,2023-02-10,available,Backup unit,Storage Room B
+R004,Motorola XTN446,446 MHz,MT12347,2023-01-15,maintenance,Battery issue,Repair Shop
+R005,Motorola XTN446,446 MHz,MT12348,2023-01-15,available,Good condition,Storage Room A
+R006,Baofeng UV-5R,144-148 MHz,BF54322,2023-02-10,available,Good condition,Storage Room B
+R007,Motorola XTN446,446 MHz,MT12349,2023-01-15,available,Good condition,Storage Room A
+R008,Motorola XTN446,446 MHz,MT12350,2023-01-15,available,Good condition,Storage Room A
+R009,Baofeng UV-5R,144-148 MHz,BF54323,2023-02-10,available,Emergency use,Storage Room B
+R010,Motorola XTN446,446 MHz,MT12351,2023-01-15,available,Good condition,Storage Room A
+R011,Motorola XTN446,446 MHz,MT12352,2023-01-15,available,Good condition,Storage Room A
+R012,Baofeng UV-5R,144-148 MHz,BF54324,2023-02-10,available,Good condition,Storage Room B
+R013,Motorola XTN446,446 MHz,MT12353,2023-01-15,available,Good condition,Storage Room A
+R014,Motorola XTN446,446 MHz,MT12354,2023-01-15,available,Good condition,Storage Room A
+R015,Baofeng UV-5R,144-148 MHz,BF54325,2023-02-10,available,Good condition,Storage Room B
